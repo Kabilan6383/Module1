@@ -1,7 +1,7 @@
 # Datatypes-Read and Print a String in Python
 
-## NAME : BHARANIDHARAN R
-## REG NO:212224110012
+## NAME :KABILAN P
+## REG NO:212224040145
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
 
