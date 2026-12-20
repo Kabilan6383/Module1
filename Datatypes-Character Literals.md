@@ -1,7 +1,7 @@
 # Datatypes-Character Literal in Python
 
-## NAME : BHARANIDHARAN R
-## REG NO:212224110012
+## NAME : KAABILAN P
+## REG NO:212224040145
 ## 🎯 Aim
 To write a Python program that prints the characters `'T'` and `'a'` using character literals.
 
